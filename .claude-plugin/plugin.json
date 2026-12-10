@@ -1,0 +1,15 @@
+{
+  "name": "finistic",
+  "displayName": "Finistic",
+  "version": "1.0.0",
+  "description": "Financial assistant for Finistic: cash position, runway and cash-flow forecast, receivables, costs, invoice processing and strategic review from your own company data, adapted to your role.",
+  "author": {
+    "name": "Finistic Finances Kft.",
+    "email": "info@finistic.hu",
+    "url": "https://www.finistic.hu"
+  },
+  "homepage": "https://www.finistic.hu/en/ai-connector-guide/",
+  "license": "LicenseRef-Finistic",
+  "keywords": ["finance", "cash flow", "invoices", "small business", "Hungary"],
+  "privacyPolicyUrl": "https://www.finistic.hu/adatkezeles/"
+}

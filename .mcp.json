@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "finistic": {
+      "type": "http",
+      "url": "https://mcp.finistic.hu/mcp"
+    }
+  }
+}
