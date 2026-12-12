@@ -66,7 +66,7 @@ _Period: [ ]; currency: [ ]; [conversion: MNB, date]._
 
 **Risks**
 
-- [ ] (e.g. customer dependence, cost concentration, slipping receipts)
+- [ ] (for example customer dependence, cost concentration, slipping receipts)
 
 **What if: [scenario]**
 

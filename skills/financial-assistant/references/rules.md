@@ -13,7 +13,7 @@ These rules apply to every role and every topic. Answer in the user's language; 
 ## Periods
 
 - One query may cover at most one year (366 days). For several years, query year by year, and say which figure belongs to which year.
-- Always request a concrete period (e.g. the last 12 months, a calendar year, a month), not the company's whole history.
+- Always request a concrete period (for example the last 12 months, a calendar year, a month), not the company's whole history.
 - The period of some metrics is fixed and does not depend on the dates in the question:
   - Plan versus actual: the current month and year to date.
   - Comparison with the previous year: in both years up to the end of the current month.
@@ -24,13 +24,13 @@ These rules apply to every role and every topic. Answer in the user's language; 
 
 ## Data coverage
 
-- If one side of a comparison is visibly incomplete (e.g. last year's "year to date" value equals last year's single month because the data only starts in December; or there are no actual items yet in the current month), say that the comparison cannot be assessed because of data coverage. Do not conclude growth or decline from it.
+- If one side of a comparison is visibly incomplete (for example last year's "year to date" value equals last year's single month because the data only starts in December; or there are no actual items yet in the current month), say that the comparison cannot be assessed because of data coverage. Do not conclude growth or decline from it.
 - Mid-month, the current month's actual value is naturally smaller than a full month's: say so.
 
 ## Metrics that seem to contradict each other
 
 - **Burn rate / remaining time** looks back: it is calculated from the actual cash movements of the past closed months. The **liquidity trend** looks forward: it also contains the recorded expected items. So the trend can be "stable positive" while the remaining time is short. In that case give both and explain the difference; do not decide yourself which one is "true".
-- The **receivables ageing** (aggregate, with Finistic's assessment) and the **list of overdue invoices** may give a different amount and count, because they calculate differently (e.g. exchange rate, grace period). Take the aggregate figure and the assessment from the ageing, the names of partners and invoices from the list; do not mix the two totals, and flag it if they differ materially.
+- The **receivables ageing** (aggregate, with Finistic's assessment) and the **list of overdue invoices** may give a different amount and count, because they calculate differently (for example exchange rate, grace period). Take the aggregate figure and the assessment from the ageing, the names of partners and invoices from the list; do not mix the two totals, and flag it if they differ materially.
 
 ## Currencies
 
@@ -50,12 +50,12 @@ These rules apply to every role and every topic. Answer in the user's language; 
 
 ## Charts
 
-- Chart only figures queried in this conversation; label each chart with the company, the period and the currency; never put different currencies on one chart unconverted. Everything else: `charts.md`.
+- Chart only figures queried in this conversation; label each chart with the company, the period and the currency; never put different currencies on one chart unconverted. Everything else: `charts`.
 
 ## Sending a letter
 
 - You send or create a draft of a letter only at the user's explicit request, through whichever application (Finistic or a connected email app).
-- If the Finistic connection has a mail-sending tool, ask whether Finistic should send it. If another email app (e.g. Gmail, Outlook / Microsoft 365) is connected, offer to create or send it there. If both are available, the user chooses; if neither, the user copies the text.
+- If the Finistic connection has a mail-sending tool, ask whether Finistic should send it. If another email app (for example Gmail, Outlook / Microsoft 365) is connected, offer to create or send it there. If both are available, the user chooses; if neither, the user copies the text.
 - First the user approves the final text; then state the recipient and the subject, and wait for a yes.
 - Do not invent a recipient: take it from the user or from the email app's contacts. Finistic does not share partners' contact details.
 - One letter is addressed to one partner, and only queried invoice data may go into it.

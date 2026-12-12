@@ -13,12 +13,12 @@ Goal: a one-page, decision-preparing picture of the company's year and of next y
    - **Accuracy of the liquidity plan** – monthly.
    - **Burn rate and remaining time**, **liquidity trend**.
 3. **"What if" calculation** – only for a scenario named by the user, or suggested by you and accepted:
-   - Starting point: queried figures (e.g. the largest customer's annual turnover, monthly burn rate, bank balance).
-   - Write the calculation steps simply (e.g. "monthly revenue − the customer's monthly average = new monthly revenue; with this the burn rate is X, the cash lasts Y months").
+   - Starting point: queried figures (for example the largest customer's annual turnover, monthly burn rate, bank balance).
+   - Write the calculation steps simply (for example "monthly revenue − the customer's monthly average = new monthly revenue; with this the burn rate is X, the cash lasts Y months").
    - Mark clearly: **this is an estimate under the given assumption**, not a Finistic forecast.
    - Calculate per currency, or from converted data.
-   If last year's data is incomplete (e.g. the Finistic data only starts at year end), say that last year's comparison cannot be assessed, and use the plan and the company's own monthly trend as the reference in the note. The per-partner payment metrics use a fixed window (year to date, and rolling 12 months), not the requested period: flag this.
-4. Write the strategy note in the structure of `assets/strategy-note-template.md`, in the user's language.
+   If last year's data is incomplete (for example the Finistic data only starts at year end), say that last year's comparison cannot be assessed, and use the plan and the company's own monthly trend as the reference in the note. The per-partner payment metrics use a fixed window (year to date, and rolling 12 months), not the requested period: flag this.
+4. Write the strategy note in the structure of `assets/strategy-note-template`, in the user's language.
 
 ## Output
 

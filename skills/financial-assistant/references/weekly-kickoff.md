@@ -7,9 +7,9 @@ Goal: at the start of the week, a short picture that turns into actions: how muc
 1. Clarify the company. Default: today, and the next 4–8 weeks.
 2. Query once each (at most 7 queries):
    - **Bank account balances** (converted for the whole company if there are several currencies) and **liquidity trend**.
-   - **Expected amount** for at most 3 segments (rest of the month, next month, the month after): calculate the tight segment as in step 3 of `cashflow-liquidity.md`.
+   - **Expected amount** for at most 3 segments (rest of the month, next month, the month after): calculate the tight segment as in step 3 of `cashflow-liquidity`.
    - **Late expected items**: what has not arrived that was expected.
-   - **Receivables ageing** and the **list of overdue invoices**: whom to call (by the priority in `receivables.md`, at most 3 partners).
+   - **Receivables ageing** and the **list of overdue invoices**: whom to call (by the priority in `receivables`, at most 3 partners).
    - **Invoices awaiting approval**: if approval is switched on at the company and the user is an approver.
    - If budget remains: **cost structure** for the previous month against the month before, only the biggest change.
 3. Request details only for an outlier.

@@ -16,7 +16,7 @@ Goal: show where actuals deviate from the plan in a period, how big the deviatio
 
 - First sentence: the total deviation for the period, with currency, and the item that deviates most.
 - Variance table (at most 5–8 rows), biggest deviations first.
-- If the interface can: plan versus actual bar pairs on a chart (`charts.md`).
+- If the interface can: plan versus actual bar pairs on a chart (`charts`).
 - 2–3 checkable hypotheses about the causes, and one suggested next step.
 
 ## Avoid

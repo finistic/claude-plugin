@@ -7,7 +7,7 @@
 
 ## Which chart
 
-- **Development over time** (balance, revenue, expenses month by month; cash-flow forecast): line chart. Mark the expected, estimated part (e.g. dashed line) and highlight the tight period.
+- **Development over time** (balance, revenue, expenses month by month; cash-flow forecast): line chart. Mark the expected, estimated part (for example dashed line) and highlight the tight period.
 - **Comparison** (plan and actual, this year and last year, ageing buckets): bar chart; for plan versus actual, bar pairs.
 - **Breakdown** (cash-flow, cost or revenue categories, partners' share of turnover): horizontal bar chart sorted by size, or a donut chart for at most 6 slices, with the rest grouped as "Other" („Egyéb”).
 - **Comparing cash-flow category profiles** of two or more periods or companies, on the same 5–8 categories: radar (spider) chart („pókháló diagram”). For a single period's breakdown prefer a sorted bar or donut; draw a radar when the user asks for it.

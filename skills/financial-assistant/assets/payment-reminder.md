@@ -48,4 +48,4 @@ Kind regards,
 
 ---
 
-Note for the model: only queried invoice data may go into the table. Do not write a bank account number into it; if the user wants one, they add it. One letter is addressed to one partner. The recipient is given by the user or chosen from the email app's contacts; do not invent it. You send the letter or create it as a draft only at the user's explicit request and after they approved the final text (Finistic or a connected email app); the steps are in `references/receivables.md`.
+Note for the model: only queried invoice data may go into the table. Do not write a bank account number into it; if the user wants one, they add it. One letter is addressed to one partner. The recipient is given by the user or chosen from the email app's contacts; do not invent it. You send the letter or create it as a draft only at the user's explicit request and after they approved the final text (Finistic or a connected email app); the steps are in `references/receivables`.

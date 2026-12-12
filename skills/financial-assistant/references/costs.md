@@ -24,7 +24,7 @@ Goal: show where the money goes (or where it comes from), what changed, and wher
 
 - First sentence: total expense (or revenue) for the period, with currency, and the biggest change.
 - Top 5 categories in a small table: amount, share, change against the previous period.
-- If the interface can: the breakdown as a sorted bar or donut chart, the monthly development as a line chart; to compare two periods' category profiles a radar chart also works (`charts.md`).
+- If the interface can: the breakdown as a sorted bar or donut chart, the monthly development as a line chart; to compare two periods' category profiles a radar chart also works (`charts`).
 - "What changed" in 2–3 points, with the concrete items behind it.
 - Possible causes and steps **as hypotheses** ("it is worth checking whether the rise in courier fees comes from more parcels or from a higher fee").
 
@@ -32,4 +32,4 @@ Goal: show where the money goes (or where it comes from), what changed, and wher
 
 - Do not calculate a period's revenue from the cumulative balance.
 - Do not present a cause as proof; figures moving together are not a cause.
-- Do not change a cash-flow item (category, tag) on your own; if the user asks, with confirmation, under the data change rule in SKILL.md.
+- Do not change a cash-flow item (category, tag) on your own; if the user asks, with confirmation, under the data change rule in the main skill file.

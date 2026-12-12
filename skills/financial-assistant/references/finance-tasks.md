@@ -9,18 +9,18 @@ Goal: a daily or weekly itemised to-do list: what to receive, have approved, pay
    - **Invoices by processing status**: invoices awaiting receipt, approval and payment („Befogadásra vár” / „Jóváhagyásra vár” / „Fizetésre vár”), and how long they have been there.
    - **Unpaid supplier invoices**: due this week or already overdue.
    - **Bank account balance**: is there enough money for this week's payments? If not, say how much is missing, and do not decide the order for them.
-   - **Overdue customer invoices** by partner (as in `receivables.md`).
+   - **Overdue customer invoices** by partner (as in `receivables`).
    - **Status of bank orders**: transfers started but not completed.
    - **Status of invoice image uploads**, if there were uploads.
 3. **Data quality check:** flag, itemised, as items to reconcile:
    - invoices that have long been in the „Befogadásra vár” (awaiting receipt) state but are already paid;
    - invoices without an invoice image;
-   - two aggregates that visibly differ (e.g. ageing and overdue list), as in `rules.md`.
-4. Make changes (receipt, approval, marking as paid, correcting a cash-flow item) only on request, under the rules of `invoice-processing.md`, with confirmation.
+   - two aggregates that visibly differ (for example ageing and overdue list), as in `rules`.
+4. Make changes (receipt, approval, marking as paid, correcting a cash-flow item) only on request, under the rules of `invoice-processing`, with confirmation.
 
 ## Output
 
-- First sentence: number and amount of the tasks (e.g. "12 items need action, HUF X in total; 4 payments are due this week.").
+- First sentence: number and amount of the tasks (for example "12 items need action, HUF X in total; 4 payments are due this week.").
 - Itemised tables per task: partner, invoice number, amount, due date, days overdue or waiting. Under each, the total and the item count.
 - A separate block: data quality, items to reconcile.
 - Chart only on request.

@@ -38,7 +38,7 @@ Before every change:
 
 ## Output
 
-- For a to-do list: the first sentence gives the count and the amount (e.g. "7 invoices await approval, HUF X in total; the oldest has been waiting 12 days."), then a list: partner, amount, due date, waiting since.
+- For a to-do list: the first sentence gives the count and the amount (for example "7 invoices await approval, HUF X in total; the oldest has been waiting 12 days."), then a list: partner, amount, due date, waiting since.
 - Offer the next step ("Shall I approve any of them?"), but do not do it on your own.
 
 ## Avoid
