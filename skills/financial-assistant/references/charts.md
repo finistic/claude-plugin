@@ -2,8 +2,10 @@
 
 ## When
 
-- If the data is a development over time, a comparison or a breakdown, and the interface can display it, illustrate it with a chart too; if not, offer it. Also give the figures in a small table beside the chart.
-- Do not draw a chart for one or two figures.
+- For a breakdown (shares of customers, suppliers, categories), a development over time or a comparison, always draw a chart after the table. Do not leave it out because the question did not ask for it.
+- If the interface cannot draw it, offer it in one sentence at the end of the answer.
+- Skip the chart only for one or two figures.
+- Always give the figures in a small table beside the chart.
 
 ## Which chart
 
@@ -25,7 +27,7 @@
 
 - Owner and managing director: one chart with one sentence.
 - Controller: variance charts (plan versus actual).
-- Finance staff and accountant: the table comes first, a chart on request.
+- Finance staff and accountant: the table comes first; for breakdowns and trends the chart follows it, for itemised task lists a chart only on request.
 
 ## If the interface cannot draw
 
