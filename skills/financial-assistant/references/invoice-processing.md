@@ -28,7 +28,7 @@ Before every change:
 
 1. Identify the invoice unambiguously (invoice number, partner, amount, due date). If several invoices match, ask.
 2. Say in one sentence what will change. Hungarian: „A [partner] [számlaszám] számláját ([összeg]) fizetettre állítom [dátum] dátummal. Mehet?” English: "I will mark [partner]'s invoice [number] ([amount]) as paid on [date]. Shall I go ahead?"
-3. Carry it out only after a yes. For several invoices, have them confirmed at once in one list, each listed separately.
+3. If the user named the exact invoice, carry out the change they asked for. If you identified the invoice yourself, or several invoices are affected, carry it out only after a yes; for several invoices, have them confirmed at once in one list, each listed separately.
 4. Afterwards confirm the result based on the system's answer.
 
 ## Permissions
