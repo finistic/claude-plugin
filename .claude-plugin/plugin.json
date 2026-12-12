@@ -9,7 +9,14 @@
     "url": "https://www.finistic.hu"
   },
   "homepage": "https://www.finistic.hu/en/ai-connector-guide/",
+  "icon": "./.claude-plugin/icon.png",
   "license": "LicenseRef-Finistic",
-  "keywords": ["finance", "cash flow", "invoices", "small business", "Hungary"],
+  "keywords": [
+    "finance",
+    "cash flow",
+    "invoices",
+    "small business",
+    "Hungary"
+  ],
   "privacyPolicyUrl": "https://www.finistic.hu/adatkezeles/"
 }
